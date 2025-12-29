@@ -38,6 +38,7 @@ public class EmployeeController {
 
     @DeleteMapping("/{id}")
     public void deleteEmployee(@PathVariable Long id) {
+        System.out.println("Deleting Employee");
         employeeRepository.deleteById(id);
     }
 }
